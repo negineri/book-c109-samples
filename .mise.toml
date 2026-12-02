@@ -1,8 +1,8 @@
 [tools]
-terraform = "1.16.5"
-terramate = "0.17.3"
+terraform = "1.17.2"
+terramate = "0.17.4"
 bitwarden-secrets-manager = "2.1.0"
-uv = "0.12.24"
+uv = "0.13.10"
 
 [env]
 _.python.venv = { path = ".venv", create = true }
