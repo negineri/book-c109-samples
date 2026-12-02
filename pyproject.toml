@@ -6,6 +6,5 @@ requires-python = ">=3.13"
 dependencies = [
     "ansible>=15.1.0",
     "ansible-lint>=26.11.1",
-    "ansible-pylibssh>=1.4.0",
     "bitwarden-sdk>=2.1.0",
 ]
