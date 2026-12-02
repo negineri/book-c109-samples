@@ -7,8 +7,5 @@ dependencies = [
     "ansible>=15.1.0",
     "ansible-lint>=26.11.1",
     "ansible-pylibssh>=1.4.0",
-    "bcrypt>=3.0.0,<5.0.0",
     "bitwarden-sdk>=2.1.0",
-    "passlib>=1.7.4",
-    "pytz>=2026.1.post1",
 ]
