@@ -1,0 +1,5 @@
+[env]
+_.python.venv = { path = ".venv", create = true }
+
+TF_PLUGIN_CACHE_DIR = "$HOME/.terraform.d/plugin-cache"
+TM_DISABLE_SAFEGUARDS = "git-untracked,git-uncommitted"

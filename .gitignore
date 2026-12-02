@@ -1,0 +1,13 @@
+.venv/
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+tfplan
+/secrets
+mise.local.toml
+.bw-provider-state
+.ansible
+__pycache__/
+.DS_Store
