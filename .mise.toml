@@ -1,7 +1,6 @@
 [tools]
 terraform = "1.17.2"
 terramate = "0.17.4"
-bitwarden-secrets-manager = "2.1.0"
 uv = "0.13.10"
 
 [env]
